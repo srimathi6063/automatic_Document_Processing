@@ -78,7 +78,7 @@ EMAIL_CONFIG = {
     'smtp_port': 587,
     'sender_email': 'your-email@gmail.com',  # Your Gmail
     'sender_password': 'your-app-password',  # Gmail App Password
-    'recipient_email': 'srimathi.s@uniware.net'
+    'recipient_email': 'your-email@gmail.com'
 }
 ```
 
@@ -294,8 +294,9 @@ For issues or questions:
 
 ## 📝 License
 
-This project is for internal use at Uniwaresystems Pvt Ltd.
+
 
 ---
 
 **Ready to process documents automatically! 🎉**
+
